@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Donor Dashboard</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f4f6f9;
+}
+
+.header{
+    background:#2e7d32;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.form-container{
+    width:500px;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0px 0px 10px rgba(0,0,0,0.2);
+}
+
+.form-container h2{
+    text-align:center;
+    color:#2e7d32;
+    margin-bottom:20px;
+}
+
+label{
+    display:block;
+    margin-top:10px;
+    font-weight:bold;
+}
+
+input[type=text]{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+input[type=submit]{
+    width:100%;
+    background:#2e7d32;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+input[type=submit]:hover{
+    background:#1b5e20;
+}
+
+.links{
+    text-align:center;
+    margin-top:20px;
+}
+
+.links a{
+    text-decoration:none;
+    background:#2e7d32;
+    color:white;
+    padding:10px 20px;
+    border-radius:5px;
+    margin:5px;
+    display:inline-block;
+}
+
+.links a:hover{
+    background:#1b5e20;
+}
+
+.info-box{
+    width:500px;
+    margin:20px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0px 0px 10px rgba(0,0,0,0.2);
+}
+
+.info-box h3{
+    color:#2e7d32;
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="header">
+    <h1>🍱 Food Rescue Network</h1>
+</div>
+
+<div class="info-box">
+    <h3>Donor Dashboard</h3>
+    <p>Donate surplus food and help reduce food waste. Your donation can feed people in need.</p>
+</div>
+
+<div class="form-container">
+
+<h2>Add Food Donation</h2>
+
+<form action="DonationServlet" method="post">
+
+<label>Donor Name</label>
+<input type="text" name="donorName" required>
+
+<label>Food Name</label>
+<input type="text" name="foodName" required>
+
+<label>Quantity</label>
+<input type="text" name="quantity" required>
+
+<label>Expiry Time</label>
+<input type="datetime-local" name="expiryTime" required>
+
+<label>Location</label>
+<input type="text" name="location" required>
+
+<label>Phone number</label>
+<input type="tel" name="phoneno" required>
+
+<input type="submit" value="Post Donation">
+
+</form>
+
+<div class="links">
+    <a href="viewDonations.jsp">View Donations</a>
+    <a href="logout.jsp">Logout</a>
+</div>
+
+</div>
+
+</body>
+</html>
